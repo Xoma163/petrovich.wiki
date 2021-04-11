@@ -1,7 +1,3 @@
-## FAQ
-
-***
-
 Q: **Где лежит сам бот в этом django проекте?**
 
 A: apps/bot/. Обработка запросов - classes/bots/, API - views.py, команды - commands/
